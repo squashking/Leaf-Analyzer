@@ -5,6 +5,9 @@
 
 **Leaf Analyzer** is an open-source GUI tool for automated measurement of leaf traits—area, dimensions, perimeter, count, green index, and percent damage (e.g., herbivory/disease). The application is implemented in MATLAB and distributed as a standalone program (no MATLAB license required). Installers are available for Windows, Linux, and macOS.
 
+## Important update — 16 December 2026
+The web version of Leaf Analyzer is now available, with a range of new features. No installation or sign-up is required: open it on your computer or phone and start analysing your images. [Try web version](https://squashking.github.io/Leaf-Analyzer-Web/)
+
 A detailed description is available in our article in Plant Phenomics:
 [Leaf Analyzer: A Fully Automated and Open-Source Tool for High-Throughput Leaf Trait Measurement](https://authors.elsevier.com/sd/article/S2643-6515(25)00151-7).
 
@@ -12,6 +15,8 @@ If you have any issues using the software, please feel free to raise them in the
 
 
 ## Latest updates
+
+**2026/12/16** -- :fire::fire: Leaf Analyzer web version now availabe [No installation/signup required](https://squashking.github.io/Leaf-Analyzer-Web/).
 
 **2026/09/18** -- :fire::fire: Leaf Analyzer v2.7.0: [New pattern support and better MacOs experience](https://github.com/squashking/Leaf-Analyzer/releases/tag/v2.7.0).
 
